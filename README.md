@@ -10,7 +10,7 @@ The text is eLitigation's web text, which the courts note "has undergone convers
 
 ## Licence
 
-The judgments are the courts' material; the Singapore Judiciary's Terms of Use allow no commercial reuse without permission. This repository is private and non-commercial. Lexifina's own work (the history, commit messages, tables and tools) is CC0 1.0. See [LICENSE](LICENSE).
+The judgments are the courts' material; the Singapore Judiciary's Terms of Use allow no commercial reuse without permission. This repository is non-commercial. Lexifina's own work (the history, commit messages, tables and tools) is CC0 1.0. See [LICENSE](LICENSE).
 
 ## Reproduce
 
